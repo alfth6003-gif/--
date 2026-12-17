@@ -1,0 +1,4 @@
+project_id = "crwdglbzaqwycbrvjdtq"
+
+[functions.admin-save]
+verify_jwt = false
